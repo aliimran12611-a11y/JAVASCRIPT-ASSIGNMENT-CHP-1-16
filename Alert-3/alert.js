@@ -1,0 +1,1 @@
+alert("Welome to JS Land \n Happy Coding!")
